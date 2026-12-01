@@ -3698,5 +3698,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-lesna-dusikova/776888396",
     "disposition": "3+kk",
     "seen_at": "2026-12-01T10:29:06Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1616797772",
+    "title": "Pronájem bytu 3+1 99 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-veveri-capkova/1616797772",
+    "disposition": "3+1",
+    "seen_at": "2026-12-01T11:26:57Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1398693964",
+    "title": "Pronájem bytu 3+1 67 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-stary-liskovec-u-posty/1398693964",
+    "disposition": "3+1",
+    "seen_at": "2026-12-01T11:26:57Z"
   }
 ]
