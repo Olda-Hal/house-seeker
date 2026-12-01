@@ -3730,5 +3730,21 @@
     "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095281-nabidka-pronajem-bytu-hybesova-brno",
     "disposition": "4+kk",
     "seen_at": "2026-12-01T12:37:59Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0ea3dcf5a479f03c0199f1",
+    "title": "Pronájem bytu 3+1 99 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-capkova/6b0ea3dcf5a479f03c0199f1/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-01T16:30:22Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0ea4124bd52952be0936f4",
+    "title": "Pronájem bytu 3+1 67 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-posty/6b0ea4124bd52952be0936f4/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-01T16:30:22Z"
   }
 ]
