@@ -3714,5 +3714,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-stary-liskovec-u-posty/1398693964",
     "disposition": "3+1",
     "seen_at": "2026-12-01T11:26:57Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1853775948",
+    "title": "Pronájem bytu 3+1 110 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-ponava-stankova/1853775948",
+    "disposition": "3+1",
+    "seen_at": "2026-12-01T12:37:59Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1095281",
+    "title": "Pronájem bytu 4+kk 74 m², Hybešova, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095281-nabidka-pronajem-bytu-hybesova-brno",
+    "disposition": "4+kk",
+    "seen_at": "2026-12-01T12:37:59Z"
   }
 ]
