@@ -3810,5 +3810,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gorkeho/6b0f2e516f50a468e9007fb7/",
     "disposition": "3+1",
     "seen_at": "2026-12-02T10:28:57Z"
+  },
+  {
+    "source": "sreality",
+    "id": "675110988",
+    "title": "Pronájem bytu 3+kk 128 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-stare-brno-husova/675110988",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T11:27:47Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2554159180",
+    "title": "Pronájem bytu 3+kk 80 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-stare-brno-husova/2554159180",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T11:27:47Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2386387020",
+    "title": "Pronájem bytu 4+1 81 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/4+1/brno-zidenice-boreticka/2386387020",
+    "disposition": "4+1",
+    "seen_at": "2026-12-02T11:27:47Z"
   }
 ]
