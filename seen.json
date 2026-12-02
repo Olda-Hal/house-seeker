@@ -3786,5 +3786,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dusikova/6b0e9dfb4b86d49d5a07e106/",
     "disposition": "3+kk",
     "seen_at": "2026-12-02T08:34:16Z"
+  },
+  {
+    "source": "sreality",
+    "id": "408772684",
+    "title": "Pronájem bytu 3+kk 64 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-ponava-stredni/408772684",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T10:28:57Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0f35b0c82163d79b00be86",
+    "title": "Pronájem bytu 3+kk 88 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-fillova/6b0f35b0c82163d79b00be86/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T10:28:57Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0f2e516f50a468e9007fb7",
+    "title": "Pronájem bytu 3+1 89 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gorkeho/6b0f2e516f50a468e9007fb7/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-02T10:28:57Z"
   }
 ]
