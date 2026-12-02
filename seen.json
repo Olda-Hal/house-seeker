@@ -3770,5 +3770,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-peroutkova/6adb6b5fe26f97c5e60fdba5/",
     "disposition": "3+kk",
     "seen_at": "2026-12-02T07:35:04Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3916259404",
+    "title": "Pronájem bytu 3+1 80 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-styrice-strz/3916259404",
+    "disposition": "3+1",
+    "seen_at": "2026-12-02T08:34:16Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0e9dfb4b86d49d5a07e106",
+    "title": "Pronájem bytu 3+kk 83 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dusikova/6b0e9dfb4b86d49d5a07e106/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T08:34:16Z"
   }
 ]
