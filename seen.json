@@ -3842,5 +3842,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-strz/6b0fcb8b444cf22dad0d265f/",
     "disposition": "3+1",
     "seen_at": "2026-12-02T12:38:03Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b100015e521a38f1f0643e8",
+    "title": "Pronájem bytu 3+kk 128 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-pekarska/6b100015e521a38f1f0643e8/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T15:27:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0ffff2bbf135577105cea4",
+    "title": "Pronájem bytu 3+kk 80 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-husova/6b0ffff2bbf135577105cea4/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T15:27:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0fff14ff60aa27c60683de",
+    "title": "Pronájem bytu 4+1 81 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-boreticka/6b0fff14ff60aa27c60683de/",
+    "disposition": "4+1",
+    "seen_at": "2026-12-02T15:27:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0feae0034952ba740a8eb2",
+    "title": "Pronájem bytu 3+kk 64 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stredni/6b0feae0034952ba740a8eb2/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-02T15:27:27Z"
   }
 ]
