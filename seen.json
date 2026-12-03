@@ -3898,5 +3898,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-novy-liskovec-plachty/108814412",
     "disposition": "3+kk",
     "seen_at": "2026-12-03T08:35:22Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2385272908",
+    "title": "Pronájem bytu 3+1 75 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-kralovo-pole-kubesova/2385272908",
+    "disposition": "3+1",
+    "seen_at": "2026-12-03T10:29:37Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1395417164",
+    "title": "Pronájem bytu 3+1 75 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-reckovice-letovicka/1395417164",
+    "disposition": "3+1",
+    "seen_at": "2026-12-03T10:29:37Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1057c90ed490abd9019f69",
+    "title": "Pronájem bytu 3+kk 75 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-zahradnicka/6b1057c90ed490abd9019f69/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-03T10:29:37Z"
   }
 ]
