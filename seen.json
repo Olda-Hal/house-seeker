@@ -3930,5 +3930,21 @@
     "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/886096-nabidka-pronajem-bytu-sedlakova-brno",
     "disposition": "3+kk",
     "seen_at": "2026-12-03T13:29:15Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2179752012",
+    "title": "Pronájem bytu 3+kk 70 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-stranice-bohuslava-martinu/2179752012",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-03T14:30:20Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b11380050e8967f000f25c7",
+    "title": "Pronájem bytu 3+1 75 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-letovicka/6b11380050e8967f000f25c7/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-03T14:30:20Z"
   }
 ]
