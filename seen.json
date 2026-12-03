@@ -3946,5 +3946,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-letovicka/6b11380050e8967f000f25c7/",
     "disposition": "3+1",
     "seen_at": "2026-12-03T14:30:20Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2799460428",
+    "title": "Pronájem bytu 3+kk 121 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-stranice-bohuslava-martinu/2799460428",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-03T15:29:25Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b113ed187d1a031db005dfc",
+    "title": "Pronájem bytu 3+1 75 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kubesova/6b113ed187d1a031db005dfc/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-03T15:29:25Z"
   }
 ]
