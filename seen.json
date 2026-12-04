@@ -4010,5 +4010,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-husovice-provaznikova/1292066892",
     "disposition": "3+kk",
     "seen_at": "2026-12-04T12:28:29Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1994612812",
+    "title": "Pronájem bytu 3+1 75 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-slatina-dedicka/1994612812",
+    "disposition": "3+1",
+    "seen_at": "2026-12-04T13:22:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b12b2debb294b9d630e16eb",
+    "title": "Pronájem bytu 3+1 64 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-cejkovicka/6b12b2debb294b9d630e16eb/",
+    "disposition": "3+1",
+    "seen_at": "2026-12-04T13:22:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b12a4e43ea4a2e5790e645b",
+    "title": "Pronájem bytu 3+kk 81 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-provaznikova/6b12a4e43ea4a2e5790e645b/",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-04T13:22:56Z"
   }
 ]
