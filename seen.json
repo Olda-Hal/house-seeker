@@ -5122,5 +5122,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6ac793244c2d1f6168023013/",
     "disposition": "1+kk",
     "seen_at": "2026-12-04T19:21:57Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b12cdd6b8d1ad88ee01ce76",
+    "title": "Pronájem bytu 1+1 53 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-slovakova/6b12cdd6b8d1ad88ee01ce76/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-04T20:22:40Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6995c7bb0885d78ddc023fa4",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6995c7bb0885d78ddc023fa4/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-04T20:22:40Z"
   }
 ]
