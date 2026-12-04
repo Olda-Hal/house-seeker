@@ -3994,5 +3994,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-bystrc-chudcicka/1749246028",
     "disposition": "3+kk",
     "seen_at": "2026-12-04T09:24:08Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1913872460",
+    "title": "Pronájem bytu 3+1 64 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+1/brno-zidenice-cejkovicka/1913872460",
+    "disposition": "3+1",
+    "seen_at": "2026-12-04T12:28:29Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1292066892",
+    "title": "Pronájem bytu 3+kk 81 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/3+kk/brno-husovice-provaznikova/1292066892",
+    "disposition": "3+kk",
+    "seen_at": "2026-12-04T12:28:29Z"
   }
 ]
