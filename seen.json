@@ -5146,5 +5146,37 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-chrlice-ctiradova/3247333452",
     "disposition": "1+kk",
     "seen_at": "2026-12-04T21:21:24Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae4a2cd1be9fd8a820fcb62",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6ae4a2cd1be9fd8a820fcb62/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-04T22:21:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0d7f9fdc9eb6d1d907b592",
+    "title": "Pronájem bytu 1+1 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-krokova/6b0d7f9fdc9eb6d1d907b592/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-04T22:21:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0973dcf1c2b6fbba030688",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b0973dcf1c2b6fbba030688/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-04T22:21:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6aec64cf46582f97130efd29",
+    "title": "Pronájem bytu 1+kk 22 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bolzanova/6aec64cf46582f97130efd29/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-04T22:21:48Z"
   }
 ]
