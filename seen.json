@@ -5258,5 +5258,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stredni/6b135340a0edeaf4c5068cb4/",
     "disposition": "1+1",
     "seen_at": "2026-12-05T16:22:04Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ac6719299d5c1bdcb01794c",
+    "title": "Pronájem bytu 1+kk 37 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koblizna/6ac6719299d5c1bdcb01794c/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T17:21:36Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6af47e1f4eb6c6130b073256",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-rebesovicka/6af47e1f4eb6c6130b073256/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T17:21:36Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6a9a058ccd2b8bb8890611e9",
+    "title": "Pronájem bytu 1+1 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-pechova/6a9a058ccd2b8bb8890611e9/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-05T17:21:36Z"
   }
 ]
