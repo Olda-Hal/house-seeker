@@ -5242,5 +5242,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-cejl/6b10217026682a653e08cab7/",
     "disposition": "1+kk",
     "seen_at": "2026-12-05T09:22:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1180e1a255fc707f0489d9",
+    "title": "Pronájem bytu 1+kk 42 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/6b1180e1a255fc707f0489d9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T16:22:04Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b135340a0edeaf4c5068cb4",
+    "title": "Pronájem bytu 1+1 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stredni/6b135340a0edeaf4c5068cb4/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-05T16:22:04Z"
   }
 ]
