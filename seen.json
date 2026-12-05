@@ -5186,5 +5186,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-langrova/6b12f28298c90a6acc07a0ca/",
     "disposition": "1+1",
     "seen_at": "2026-12-05T01:22:25Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4030529612",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabovresky-kralovopolska/4030529612",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T08:23:32Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1385390156",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-malomerice-wagnerova/1385390156",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T08:23:32Z"
   }
 ]
