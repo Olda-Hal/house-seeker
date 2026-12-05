@@ -5202,5 +5202,45 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-malomerice-wagnerova/1385390156",
     "disposition": "1+kk",
     "seen_at": "2026-12-05T08:23:32Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1962827852",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-trida-generala-piky/1962827852",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T09:22:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6adf4f0a22a793f5cd0dae91",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-libusino-udoli/6adf4f0a22a793f5cd0dae91/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T09:22:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0eff52b1b01fe2130f4e24",
+    "title": "Pronájem bytu 1+kk 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratri-zurku/6b0eff52b1b01fe2130f4e24/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T09:22:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0f405bfc7cc19fd901c0ff",
+    "title": "Pronájem bytu 1+kk 18 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kroftova/6b0f405bfc7cc19fd901c0ff/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T09:22:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b10217026682a653e08cab7",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-cejl/6b10217026682a653e08cab7/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-05T09:22:19Z"
   }
 ]
