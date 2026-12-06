@@ -5554,5 +5554,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-klatovska/6b0e7e15b3eb7e732b016ae9/",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T21:21:38Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ad9ccb02b8aac5b80061358",
+    "title": "Pronájem bytu 1+kk 34 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ad9ccb02b8aac5b80061358/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T22:21:45Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6af31b5e623b0328770a7336",
+    "title": "Pronájem bytu 1+kk 39 m² \n rezervováno",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hrazka/6af31b5e623b0328770a7336/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T22:21:45Z"
   }
 ]
