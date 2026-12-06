@@ -5338,5 +5338,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6a2aa0e6512fb9dfff05f476/",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T08:24:17Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3033927756",
+    "title": "Pronájem bytu 1+1 45 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-cernovice-turgenevova/3033927756",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T09:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae85b55710b14fb170462e1",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-pekarska/6ae85b55710b14fb170462e1/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T09:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6af4468ef88ab5a1da05533b",
+    "title": "Pronájem bytu 1+1 36 m² \n rezervováno",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-teyschlova/6af4468ef88ab5a1da05533b/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T09:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ad33bf27de1f2478109fa7c",
+    "title": "Pronájem bytu 1+1 45 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-turgenevova/6ad33bf27de1f2478109fa7c/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T09:22:12Z"
   }
 ]
