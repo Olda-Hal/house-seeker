@@ -5314,5 +5314,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-spodni/6b09bc7d7ec254c423007308/",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T07:21:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2672975948",
+    "title": "Pronájem bytu 1+kk 26 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-ponava-stredni/2672975948",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T08:24:17Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae486f944648d26b8095d3e",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-soubezna/6ae486f944648d26b8095d3e/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T08:24:17Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6a2aa0e6512fb9dfff05f476",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6a2aa0e6512fb9dfff05f476/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T08:24:17Z"
   }
 ]
