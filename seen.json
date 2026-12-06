@@ -5370,5 +5370,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-turgenevova/6ad33bf27de1f2478109fa7c/",
     "disposition": "1+1",
     "seen_at": "2026-12-06T09:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b145f211bddcf59870f7855",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b145f211bddcf59870f7855/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T10:21:54Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0d0daffc66b628db00f515",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b0d0daffc66b628db00f515/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T10:21:54Z"
   }
 ]
