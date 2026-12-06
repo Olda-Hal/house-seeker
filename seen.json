@@ -5434,5 +5434,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-vranovska/3365601356",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T15:21:51Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6afac06550b0703c950e7002",
+    "title": "Pronájem bytu 1+kk 48 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bozetechova/6afac06550b0703c950e7002/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T16:21:29Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1510f1b6ca32f3140b5988",
+    "title": "Pronájem bytu 1+kk 26 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stredni/6b1510f1b6ca32f3140b5988/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T16:21:29Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6abf9a8c66bd789f200c2ca4",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6abf9a8c66bd789f200c2ca4/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T16:21:29Z"
   }
 ]
