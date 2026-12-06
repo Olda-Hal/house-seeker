@@ -5530,5 +5530,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ad9cedaf38e4c66c10e15d2/",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T19:21:24Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1926783052",
+    "title": "Pronájem bytu 1+1 38 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-horni-herspice-zahumenice/1926783052",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T21:21:38Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1097108",
+    "title": "Pronájem bytu 1+1 29 m², Halasovo náměstí, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1097108-nabidka-pronajem-bytu-halasovo-namesti-brno",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T21:21:38Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0e7e15b3eb7e732b016ae9",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-klatovska/6b0e7e15b3eb7e732b016ae9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T21:21:38Z"
   }
 ]
