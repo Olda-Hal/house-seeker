@@ -5474,5 +5474,53 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-komarovska/6b04dfef87267731dd050db6/",
     "disposition": "1+kk",
     "seen_at": "2026-12-06T17:21:37Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2253615180",
+    "title": "Pronájem bytu 1+kk 48 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-kralovo-pole-bozetechova/2253615180",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T18:23:23Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3019714636",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-komarov-dornych/3019714636",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T18:23:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6abf9c0e9c12d4edc70aae1c",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6abf9c0e9c12d4edc70aae1c/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T18:23:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6abf9d57902fd7a8be03f464",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6abf9d57902fd7a8be03f464/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T18:23:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b15517d95e7192f54064fc0",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-pastrnkova/6b15517d95e7192f54064fc0/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-06T18:23:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6abfa23f6f5dbb669500626d",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6abfa23f6f5dbb669500626d/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-06T18:23:23Z"
   }
 ]
