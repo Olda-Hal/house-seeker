@@ -5746,5 +5746,69 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-bosonohy-vzhledna/4060307532",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1484939340",
+    "title": "Pronájem bytu 1+kk 23 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-veveri-hoppova/1484939340",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1602379852",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-lastuvkova/1602379852",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3162660940",
+    "title": "Pronájem bytu 1+kk 26 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-ponava-stredni/3162660940",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "662855756",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-veveri-antoninska/662855756",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4017451084",
+    "title": "Pronájem bytu 1+kk 22 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-vlhka/4017451084",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1703043148",
+    "title": "Pronájem bytu 1+1 44 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-brno-mesto-starobrnenska/1703043148",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "913609",
+    "title": "Pronájem bytu 1+1 44 m², Starobrněnská, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/913609-nabidka-pronajem-bytu-starobrnenska-brno",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16773e5e2bf2302d0501f9",
+    "title": "Pronájem bytu 1+kk 37 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-zoologicke-zahrady/6b16773e5e2bf2302d0501f9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T11:22:10Z"
   }
 ]
