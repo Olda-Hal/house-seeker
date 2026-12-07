@@ -5938,5 +5938,77 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6b16b2049718b0254a0c8933/",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T13:23:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3388944460",
+    "title": "Pronájem bytu 1+kk 21 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-vaclavska/3388944460",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "184496204",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-vaclavska/184496204",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "704970828",
+    "title": "Pronájem bytu 1+kk 17 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-hybesova/704970828",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "173957196",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-trida-generala-piky/173957196",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "991846476",
+    "title": "Pronájem bytu 1+1 45 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabovresky-klimova/991846476",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1097068",
+    "title": "Pronájem bytu 1+1 36 m², Palackého třída, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1097068-nabidka-pronajem-bytu-palackeho-trida-brno",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b168f8a4cd84eb6ab08f615",
+    "title": "Pronájem bytu 1+kk 26 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stredni/6b168f8a4cd84eb6ab08f615/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b168b7ba2bb100333099bd0",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-antoninska/6b168b7ba2bb100333099bd0/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1687e4d885e0ca1a0da67c",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-babickova/6b1687e4d885e0ca1a0da67c/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T14:24:03Z"
   }
 ]
