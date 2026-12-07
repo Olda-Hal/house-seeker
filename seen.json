@@ -5586,5 +5586,69 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cernovice-famerovo-namesti/1544908876",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T07:27:24Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1460166732",
+    "title": "Pronájem bytu 1+1 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabrdovice-koliste/1460166732",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0d1b3740c530cfd5044324",
+    "title": "Pronájem bytu 1+1 32 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-klicova/6b0d1b3740c530cfd5044324/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0cbcd48b72d990940f3a87",
+    "title": "Pronájem bytu 1+1 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-zahumenice/6b0cbcd48b72d990940f3a87/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1141d9538e0189d801eebc",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-vomackova/6b1141d9538e0189d801eebc/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae354afd00c481271027353",
+    "title": "Pronájem bytu 1+kk 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ae354afd00c481271027353/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae3534481bc2750a70d14e9",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ae3534481bc2750a70d14e9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ad23b48b307dc00b40f6437",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ad23b48b307dc00b40f6437/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b107872ae7232caa20bee69",
+    "title": "Pronájem bytu 1+kk 32 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-libusino-udoli/6b107872ae7232caa20bee69/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T08:28:33Z"
   }
 ]
