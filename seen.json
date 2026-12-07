@@ -6130,5 +6130,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kubickova/6b16aa60a1696074d604b46c/",
     "disposition": "1+1",
     "seen_at": "2026-12-07T17:22:08Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1677537356",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-komarov-dornych/1677537356",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T18:25:55Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3838926924",
+    "title": "Pronájem bytu 1+1 41 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-brno-kroftova/3838926924",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T18:25:55Z"
   }
 ]
