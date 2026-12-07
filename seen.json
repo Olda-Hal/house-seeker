@@ -5810,5 +5810,101 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-zoologicke-zahrady/6b16773e5e2bf2302d0501f9/",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T11:22:10Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4180242508",
+    "title": "Pronájem bytu 1+1 41 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-veveri-kotlarska/4180242508",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3438243916",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-stred-vlhka/3438243916",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "804221004",
+    "title": "Pronájem bytu 1+kk 46 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-stred-vlhka/804221004",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2851041356",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-cejl/2851041356",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1487827020",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/1487827020",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "115171404",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zidenice-strakateho/115171404",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1633771596",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zebetin-hlinecka/1633771596",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1465999436",
+    "title": "Pronájem bytu 1+1 36 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-wollmanova/1465999436",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1519542348",
+    "title": "Pronájem bytu 1+1 32 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-kubickova/1519542348",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1681edcc99494d30043457",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kristenova/6b1681edcc99494d30043457/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b167a98d5b7abe092012e25",
+    "title": "Pronájem bytu 1+1 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-brozikova/6b167a98d5b7abe092012e25/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T12:29:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ae9acf9218f673f1a0d7b57",
+    "title": "Pronájem bytu 1+kk 37 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/6ae9acf9218f673f1a0d7b57/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T12:29:26Z"
   }
 ]
