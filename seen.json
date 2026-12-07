@@ -6106,5 +6106,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hoppova/6b16921b99f1c574e1019659/",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T16:23:46Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2435780684",
+    "title": "Pronájem bytu 1+1 43 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-kralovo-pole-palackeho-trida/2435780684",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T17:22:08Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16b26f70a22e7cb80a6027",
+    "title": "Pronájem bytu 1+kk 32 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-palackeho-trida/6b16b26f70a22e7cb80a6027/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T17:22:08Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16aa60a1696074d604b46c",
+    "title": "Pronájem bytu 1+1 32 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kubickova/6b16aa60a1696074d604b46c/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T17:22:08Z"
   }
 ]
