@@ -5698,5 +5698,53 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6af43c90b82cbc44c50b8c52/",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4273102924",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-cerna-pole-babickova/4273102924",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1879310412",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zebetin-listnata/1879310412",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4204945484",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-komin-kristenova/4204945484",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0be4955fe7d6b7320ed99b",
+    "title": "Pronájem bytu 1+1 29 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b0be4955fe7d6b7320ed99b/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "idnes",
+    "id": "64ece00c69e9e636500ce43c",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/64ece00c69e9e636500ce43c/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T10:22:51Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4060307532",
+    "title": "Pronájem bytu 1+kk 21 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-bosonohy-vzhledna/4060307532",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T10:22:51Z"
   }
 ]
