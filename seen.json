@@ -6010,5 +6010,61 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-babickova/6b1687e4d885e0ca1a0da67c/",
     "disposition": "1+1",
     "seen_at": "2026-12-07T14:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3403767884",
+    "title": "Pronájem bytu 1+kk 48 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-veveri-lidicka/3403767884",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "sreality",
+    "id": "383427916",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/383427916",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2316813644",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/2316813644",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4074415436",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/4074415436",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3207782476",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-koliste/3207782476",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2656174156",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-koliste/2656174156",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T15:22:59Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16902197cebf3d86066cf9",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-lastuvkova/6b16902197cebf3d86066cf9/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T15:22:59Z"
   }
 ]
