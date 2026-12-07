@@ -5650,5 +5650,53 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-libusino-udoli/6b107872ae7232caa20bee69/",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T08:28:33Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3315753036",
+    "title": "Pronájem bytu 1+1 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-lesna-brozikova/3315753036",
+    "disposition": "1+1",
+    "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1271332940",
+    "title": "Pronájem bytu 1+kk 37 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/1271332940",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3704774732",
+    "title": "Pronájem bytu 1+kk 37 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-bystrc-u-zoologicke-zahrady/3704774732",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "64ece5172de177d65c03956f",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/64ece5172de177d65c03956f/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "65b69245fa6b1122e903629c",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/65b69245fa6b1122e903629c/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T09:27:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6af43c90b82cbc44c50b8c52",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6af43c90b82cbc44c50b8c52/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-07T09:27:19Z"
   }
 ]
