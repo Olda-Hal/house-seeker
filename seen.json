@@ -6202,5 +6202,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-zahumenice/6b05ac523357c90462083818/",
     "disposition": "1+1",
     "seen_at": "2026-12-08T06:31:34Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2684301388",
+    "title": "Pronájem bytu 1+kk 17 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-hybesova/2684301388",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T08:25:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16ea6e461f54d78907cdc2",
+    "title": "Pronájem bytu 1+1 41 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kroftova/6b16ea6e461f54d78907cdc2/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T08:25:48Z"
   }
 ]
