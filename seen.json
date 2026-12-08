@@ -6234,5 +6234,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-styrice-videnska/3436929100",
     "disposition": "1+kk",
     "seen_at": "2026-12-08T09:24:12Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2782748748",
+    "title": "Pronájem bytu 1+kk 43 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-horni-herspice-repova/2782748748",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T10:22:43Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3224264780",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabovresky-lucni/3224264780",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T10:22:43Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b170f74018d7e4fdf065572",
+    "title": "Pronájem bytu 1+kk 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kroftova/6b170f74018d7e4fdf065572/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T10:22:43Z"
   }
 ]
