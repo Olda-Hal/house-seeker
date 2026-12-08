@@ -6186,5 +6186,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6b16b026e68d375e9e0db484/",
     "disposition": "1+kk",
     "seen_at": "2026-12-08T01:23:22Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16d92bcebf14edba093829",
+    "title": "Pronájem bytu 1+kk 43 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-masarykova/6b16d92bcebf14edba093829/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T06:31:34Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b05ac523357c90462083818",
+    "title": "Pronájem bytu 1+1 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-zahumenice/6b05ac523357c90462083818/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T06:31:34Z"
   }
 ]
