@@ -6218,5 +6218,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kroftova/6b16ea6e461f54d78907cdc2/",
     "disposition": "1+1",
     "seen_at": "2026-12-08T08:25:48Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4198195276",
+    "title": "Pronájem bytu 1+1 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-komin-absolonova/4198195276",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T09:24:12Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3436929100",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-styrice-videnska/3436929100",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T09:24:12Z"
   }
 ]
