@@ -6410,5 +6410,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gajdosova/6b17eb634584440a3304b328/",
     "disposition": "1+kk",
     "seen_at": "2026-12-08T17:22:24Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3720372300",
+    "title": "Pronájem bytu 1+kk 34 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stary-liskovec-u-leskavy/3720372300",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T18:25:52Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b17f36a5cc195a8a60eceec",
+    "title": "Pronájem bytu 1+1 39 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-milady-horakove/6b17f36a5cc195a8a60eceec/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T18:25:52Z"
   }
 ]
