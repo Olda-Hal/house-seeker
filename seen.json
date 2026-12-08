@@ -6162,5 +6162,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabovresky-kroftova/748773452",
     "disposition": "1+kk",
     "seen_at": "2026-12-07T20:22:08Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1854894156",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-chrlice-rebesovicka/1854894156",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T01:23:22Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1130ffbd39e760380f22d5",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-cihlarska/6b1130ffbd39e760380f22d5/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T01:23:22Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b16b026e68d375e9e0db484",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6b16b026e68d375e9e0db484/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T01:23:22Z"
   }
 ]
