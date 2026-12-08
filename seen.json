@@ -6290,5 +6290,53 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-/1239048268",
     "disposition": "1+kk",
     "seen_at": "2026-12-08T11:22:09Z"
+  },
+  {
+    "source": "sreality",
+    "id": "52453452",
+    "title": "Pronájem bytu 1+1 39 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabrdovice-milady-horakove/52453452",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T12:28:20Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1817206860",
+    "title": "Pronájem bytu 1+kk 39 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zidenice-gajdosova/1817206860",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T12:28:20Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0eafeaf9b0ddf813042981",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-lucni/6b0eafeaf9b0ddf813042981/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T12:28:20Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b116160f0c0783bbc07c224",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-spolkova/6b116160f0c0783bbc07c224/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T12:28:20Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0ff8db4520b357e004198b",
+    "title": "Pronájem bytu 1+kk 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hvezdova/6b0ff8db4520b357e004198b/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-08T12:28:20Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6a307fdab4c539b69b0cf7d3",
+    "title": "Pronájem bytu 1+1 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stefanikova/6a307fdab4c539b69b0cf7d3/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-08T12:28:20Z"
   }
 ]
