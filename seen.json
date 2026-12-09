@@ -6658,5 +6658,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b192570b611ce7efe0c7f07/",
     "disposition": "1+kk",
     "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "217538636",
+    "title": "Pronájem bytu 1+kk 21 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-lisen-jedovnicka/217538636",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T16:27:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b19547d25f9855028004e07",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-leskavy/6b19547d25f9855028004e07/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T16:27:48Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b19446c9795d47ef408d8f0",
+    "title": "Pronájem bytu 1+1 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b19446c9795d47ef408d8f0/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T16:27:48Z"
   }
 ]
