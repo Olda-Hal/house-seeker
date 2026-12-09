@@ -6706,5 +6706,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-vondrakova/6b105fa60be123ec8308cc40/",
     "disposition": "1+1",
     "seen_at": "2026-12-09T17:23:45Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2734501964",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-komarov-dornych/2734501964",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T18:26:46Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3100074060",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-ondrouskova/3100074060",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T18:26:46Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1036476492",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-drobneho/1036476492",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T18:26:46Z"
   }
 ]
