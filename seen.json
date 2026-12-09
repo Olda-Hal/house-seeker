@@ -6682,5 +6682,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b19446c9795d47ef408d8f0/",
     "disposition": "1+1",
     "seen_at": "2026-12-09T16:27:48Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3636944972",
+    "title": "Pronájem bytu 1+kk 32 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cernovice-mirova/3636944972",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T17:23:45Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6af560200523776cef0524a4",
+    "title": "Pronájem bytu 1+1 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-videnska/6af560200523776cef0524a4/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T17:23:45Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b105fa60be123ec8308cc40",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-vondrakova/6b105fa60be123ec8308cc40/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T17:23:45Z"
   }
 ]
