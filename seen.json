@@ -6578,5 +6578,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-jeneweinova/6b104ddb5dace3bbc80befba/",
     "disposition": "1+1",
     "seen_at": "2026-12-09T13:26:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1424449612",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabovresky-minska/1424449612",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T14:26:58Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6ad2303b3e46ec4d1101aeeb",
+    "title": "Pronájem bytu 1+kk 39 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-zelny-trh/6ad2303b3e46ec4d1101aeeb/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T14:26:58Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b191948c2f72362b30dbae5",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kopernikova/6b191948c2f72362b30dbae5/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T14:26:58Z"
   }
 ]
