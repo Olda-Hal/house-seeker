@@ -6546,5 +6546,37 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zidenice-/372727884",
     "disposition": "1+1",
     "seen_at": "2026-12-09T12:33:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1795645516",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stary-liskovec-u-leskavy/1795645516",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T13:26:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "520040524",
+    "title": "Pronájem bytu 1+kk 23 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-hybesova/520040524",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T13:26:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1825316940",
+    "title": "Pronájem bytu 1+kk 20 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-vaclavska/1825316940",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T13:26:53Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b104ddb5dace3bbc80befba",
+    "title": "Pronájem bytu 1+1 47 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-jeneweinova/6b104ddb5dace3bbc80befba/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T13:26:53Z"
   }
 ]
