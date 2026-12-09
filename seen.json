@@ -6602,5 +6602,61 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kopernikova/6b191948c2f72362b30dbae5/",
     "disposition": "1+kk",
     "seen_at": "2026-12-09T14:26:58Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2084925516",
+    "title": "Pronájem bytu 1+kk 27 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/2084925516",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3913183308",
+    "title": "Pronájem bytu 1+1 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-styrice-videnska/3913183308",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3485294668",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-vondrakova/3485294668",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b0fdbda336d1fe36d078f32",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hvozdecka/6b0fdbda336d1fe36d078f32/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b19214ad7cbad6d4d0fb5bd",
+    "title": "Pronájem bytu 1+1 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-voriskova/6b19214ad7cbad6d4d0fb5bd/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b192136af32ea3a6707d018",
+    "title": "Pronájem bytu 1+1 120 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-tyrsova/6b192136af32ea3a6707d018/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-09T15:25:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b192570b611ce7efe0c7f07",
+    "title": "Pronájem bytu 1+kk 20 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b192570b611ce7efe0c7f07/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-09T15:25:56Z"
   }
 ]
