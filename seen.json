@@ -6754,5 +6754,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-jedovnicka/6b198671c3f19e6c83013b0e/",
     "disposition": "1+kk",
     "seen_at": "2026-12-10T07:28:41Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b198e90f82987cb0f0f256b",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-ondrouskova/6b198e90f82987cb0f0f256b/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-10T08:31:37Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b198d6f2320dd3e62032e1f",
+    "title": "Pronájem bytu 1+kk 32 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-mirova/6b198d6f2320dd3e62032e1f/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T08:31:37Z"
   }
 ]
