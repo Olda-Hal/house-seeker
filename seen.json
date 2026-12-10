@@ -6842,5 +6842,61 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-novy-liskovec-rybnicka/3741737036",
     "disposition": "1+kk",
     "seen_at": "2026-12-10T14:27:44Z"
+  },
+  {
+    "source": "sreality",
+    "id": "568746060",
+    "title": "Pronájem bytu 1+kk 44 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-stred-udolni/568746060",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3122028620",
+    "title": "Pronájem bytu 1+kk 43 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-mesto-masarykova/3122028620",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1098415",
+    "title": "Pronájem bytu 1+kk 35 m², Střední, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1098415-nabidka-pronajem-bytu-stredni-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1aa1db014101e3d20f8a56",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-rybnicka/6b1aa1db014101e3d20f8a56/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1a9f99b8ca28b4d507e649",
+    "title": "Pronájem bytu 1+1 42 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-chalabalova/6b1a9f99b8ca28b4d507e649/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1a9f2b79b3649e37047c22",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-rybnicka/6b1a9f2b79b3649e37047c22/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1a73d91daa2585b605d3dd",
+    "title": "Pronájem bytu 1+kk 25 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-charbulova/6b1a73d91daa2585b605d3dd/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T15:24:26Z"
   }
 ]
