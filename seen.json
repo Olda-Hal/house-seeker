@@ -6802,5 +6802,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-krenova/6b1a43cb895365e31c001d3b/",
     "disposition": "1+kk",
     "seen_at": "2026-12-10T12:34:18Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3506856012",
+    "title": "Pronájem bytu 1+1 48 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-cerna-pole-provaznikova/3506856012",
+    "disposition": "1+1",
+    "seen_at": "2026-12-10T13:26:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2553700428",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-novy-liskovec-rybnicka/2553700428",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T13:26:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1110859852",
+    "title": "Pronájem bytu 1+1 42 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-kohoutovice-chalabalova/1110859852",
+    "disposition": "1+1",
+    "seen_at": "2026-12-10T13:26:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2453037132",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-novy-liskovec-rybnicka/2453037132",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-10T13:26:19Z"
   }
 ]
