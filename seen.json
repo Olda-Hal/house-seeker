@@ -7034,5 +7034,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-stred-/2607112268",
     "disposition": "1+kk",
     "seen_at": "2026-12-11T10:26:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4035145804",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-helfertova/4035145804",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T12:33:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3460653132",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-ponava-podebradova/3460653132",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T12:33:03Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1b0c59771e7003a8040a48",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-obranska/6b1b0c59771e7003a8040a48/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T12:33:03Z"
   }
 ]
