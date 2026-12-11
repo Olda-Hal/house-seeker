@@ -7138,5 +7138,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-brno-bratislavska/3857014860",
     "disposition": "1+1",
     "seen_at": "2026-12-11T16:27:41Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3471138892",
+    "title": "Pronájem bytu 1+1 38 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-foltynova/3471138892",
+    "disposition": "1+1",
+    "seen_at": "2026-12-11T17:24:12Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2243780684",
+    "title": "Pronájem bytu 1+1 47 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-komarov-jeneweinova/2243780684",
+    "disposition": "1+1",
+    "seen_at": "2026-12-11T17:24:12Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1098721",
+    "title": "Pronájem bytu 1+kk 30 m², Zimní, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1098721-nabidka-pronajem-bytu-zimni-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T17:24:12Z"
   }
 ]
