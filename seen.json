@@ -7058,5 +7058,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-obranska/6b1b0c59771e7003a8040a48/",
     "disposition": "1+kk",
     "seen_at": "2026-12-11T12:33:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "858087500",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-novy-liskovec-obla/858087500",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T13:26:27Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1098698",
+    "title": "Pronájem bytu 1+kk 28 m², Skořepka, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1098698-nabidka-pronajem-bytu-skorepka-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T13:26:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1b25ba776c70f41908e3e0",
+    "title": "Pronájem bytu 1+kk 22 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-helfertova/6b1b25ba776c70f41908e3e0/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T13:26:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1b14cf4c7c9f661708b472",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/6b1b14cf4c7c9f661708b472/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-11T13:26:27Z"
   }
 ]
