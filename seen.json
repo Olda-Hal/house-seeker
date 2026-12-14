@@ -7306,5 +7306,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-rumiste/2999214156",
     "disposition": "1+kk",
     "seen_at": "2026-12-14T11:26:08Z"
+  },
+  {
+    "source": "sreality",
+    "id": "858783820",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-pekarska/858783820",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-14T13:27:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2856284236",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-dornych/2856284236",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-14T13:27:53Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1fc7787f207925ce0a50ad",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-rumiste/6b1fc7787f207925ce0a50ad/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-14T13:27:53Z"
   }
 ]
