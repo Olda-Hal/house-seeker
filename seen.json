@@ -7290,5 +7290,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-bystrc-lastuvkova/3317325900",
     "disposition": "1+1",
     "seen_at": "2026-12-14T10:26:48Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3302252620",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabovresky-kralovopolska/3302252620",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-14T11:26:08Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2999214156",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-rumiste/2999214156",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-14T11:26:08Z"
   }
 ]
