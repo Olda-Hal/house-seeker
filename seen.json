@@ -7450,5 +7450,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-libusino-udoli/6b20f874ac83b411550aa536/",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T12:33:30Z"
+  },
+  {
+    "source": "sreality",
+    "id": "296439884",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zidenice-velkopavlovicka/296439884",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T13:26:40Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2749059148",
+    "title": "Pronájem bytu 1+kk 29 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-ponava-podebradova/2749059148",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T13:26:40Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2102c7f90e33c7310484d9",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b2102c7f90e33c7310484d9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T13:26:40Z"
   }
 ]
