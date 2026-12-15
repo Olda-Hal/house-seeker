@@ -7386,5 +7386,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-sibirska/6b203e5143d7bd431208bc1f/",
     "disposition": "1+1",
     "seen_at": "2026-12-15T08:30:47Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1275809868",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabovresky-kralovopolska/1275809868",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T09:28:17Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3440070732",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-koliste/3440070732",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T09:28:17Z"
   }
 ]
