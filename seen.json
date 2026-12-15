@@ -7426,5 +7426,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hrncirska/6b1050aa7ada27c7a00f5020/",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T10:26:11Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3084603468",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-bratislavska/3084603468",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T12:33:30Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4227551308",
+    "title": "Pronájem bytu 1+kk 52 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-novy-liskovec-kaminky/4227551308",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T12:33:30Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b20f874ac83b411550aa536",
+    "title": "Pronájem bytu 1+kk 19 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-libusino-udoli/6b20f874ac83b411550aa536/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T12:33:30Z"
   }
 ]
