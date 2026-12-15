@@ -7402,5 +7402,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-koliste/3440070732",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T09:28:17Z"
+  },
+  {
+    "source": "sreality",
+    "id": "135729228",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-stepanska/135729228",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T10:26:11Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3541782604",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-koliste/3541782604",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T10:26:11Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b1050aa7ada27c7a00f5020",
+    "title": "Pronájem bytu 1+kk 34 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hrncirska/6b1050aa7ada27c7a00f5020/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T10:26:11Z"
   }
 ]
