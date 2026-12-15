@@ -7506,5 +7506,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6b210402b84abc457e09a626/",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T14:27:17Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2327531596",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-lesna-halasovo-namesti/2327531596",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T15:25:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b210433303f61c6260225ee",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stepanska/6b210433303f61c6260225ee/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T15:25:56Z"
   }
 ]
