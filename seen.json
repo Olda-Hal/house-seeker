@@ -7522,5 +7522,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-stepanska/6b210433303f61c6260225ee/",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T15:25:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "661278796",
+    "title": "Pronájem bytu 1+kk 31 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-lisen-sedlackova/661278796",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T18:30:19Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3580514380",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-bystrc-nad-prehradou/3580514380",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T18:30:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2130e1b442ae828b09c919",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bratislavska/6b2130e1b442ae828b09c919/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T18:30:19Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2126b2857827d697020517",
+    "title": "Pronájem bytu 1+kk 52 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kaminky/6b2126b2857827d697020517/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T18:30:19Z"
   }
 ]
