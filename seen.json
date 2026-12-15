@@ -7474,5 +7474,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b2102c7f90e33c7310484d9/",
     "disposition": "1+kk",
     "seen_at": "2026-12-15T13:26:40Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3988475980",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stary-liskovec-u-posty/3988475980",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T14:27:17Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b210b3b992fa821df0736b9",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b210b3b992fa821df0736b9/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T14:27:17Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b20598c055e5a70760cbba4",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-halasovo-namesti/6b20598c055e5a70760cbba4/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T14:27:17Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b210402b84abc457e09a626",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6b210402b84abc457e09a626/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-15T14:27:17Z"
   }
 ]
