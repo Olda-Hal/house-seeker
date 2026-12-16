@@ -7634,5 +7634,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-dornych/673861708",
     "disposition": "1+kk",
     "seen_at": "2026-12-16T10:21:40Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1100018",
+    "title": "Pronájem bytu 1+kk 30 m², Herčíkova, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1100018-nabidka-pronajem-bytu-hercikova-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T11:21:13Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b226cfe1427e94e7a0d4841",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koliste/6b226cfe1427e94e7a0d4841/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T11:21:13Z"
   }
 ]
