@@ -7602,5 +7602,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-halasovo-namesti/6b2152bcdcd513877706f217/",
     "disposition": "1+kk",
     "seen_at": "2026-12-16T08:26:53Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3126480972",
+    "title": "Pronájem bytu 1+1 48 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-sobesice-/3126480972",
+    "disposition": "1+1",
+    "seen_at": "2026-12-16T09:22:56Z"
+  },
+  {
+    "source": "sreality",
+    "id": "189419596",
+    "title": "Pronájem bytu 1+1 42 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-reckovice-kubova/189419596",
+    "disposition": "1+1",
+    "seen_at": "2026-12-16T09:22:56Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "911315",
+    "title": "Pronájem bytu 1+kk 44 m², třída Generála Píky, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/911315-nabidka-pronajem-bytu-trida-generala-piky-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T09:22:56Z"
   }
 ]
