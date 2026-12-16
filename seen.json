@@ -7746,5 +7746,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6b225a94d752935c6e07d999/",
     "disposition": "1+kk",
     "seen_at": "2026-12-16T18:22:04Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2746896460",
+    "title": "Pronájem bytu 1+1 45 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-jehnice-klestinek/2746896460",
+    "disposition": "1+1",
+    "seen_at": "2026-12-16T21:21:28Z"
+  },
+  {
+    "source": "sreality",
+    "id": "867848268",
+    "title": "Pronájem bytu 1+kk 13 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-lesna-seifertova/867848268",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T21:21:28Z"
   }
 ]
