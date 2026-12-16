@@ -7698,5 +7698,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-styrice-gallasova/788156492",
     "disposition": "1+1",
     "seen_at": "2026-12-16T14:22:07Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2007650380",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-pekarska/2007650380",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T17:21:26Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2865385548",
+    "title": "Pronájem bytu 1+kk 26 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-trnita-dornych/2865385548",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T17:21:26Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b22850524ac9157240125e1",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-rybarska/6b22850524ac9157240125e1/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-16T17:21:26Z"
   }
 ]
