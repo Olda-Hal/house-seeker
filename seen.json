@@ -7786,5 +7786,21 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-spodni/6b2285cbd5eab04c690537e9/",
     "disposition": "1+kk",
     "seen_at": "2026-12-17T06:29:35Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b22969b9e8e34f53309bc8e",
+    "title": "Pronájem bytu 1+1 25 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gallasova/6b22969b9e8e34f53309bc8e/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-17T07:22:31Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b228b7ab2ab48fe1d02e624",
+    "title": "Pronájem bytu 1+kk 36 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-tocna/6b228b7ab2ab48fe1d02e624/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-17T07:22:31Z"
   }
 ]
