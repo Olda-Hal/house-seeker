@@ -7802,5 +7802,37 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-tocna/6b228b7ab2ab48fe1d02e624/",
     "disposition": "1+kk",
     "seen_at": "2026-12-17T07:22:31Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b231be5f65a6b4eb609a0c4",
+    "title": "Pronájem bytu 1+kk 28 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-svermova/6b231be5f65a6b4eb609a0c4/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-17T09:22:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b22fb70a13064c33408c30d",
+    "title": "Pronájem bytu 1+1 45 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-klestinek/6b22fb70a13064c33408c30d/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-17T09:22:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2312239dfda2cc7f024558",
+    "title": "Pronájem bytu 1+kk 43 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-chudcicka/6b2312239dfda2cc7f024558/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-17T09:22:27Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b22fc61710fac81d40cf462",
+    "title": "Pronájem bytu 1+kk 13 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-seifertova/6b22fc61710fac81d40cf462/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-17T09:22:27Z"
   }
 ]
