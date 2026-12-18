@@ -7930,5 +7930,29 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-hybesova/37826636",
     "disposition": "1+kk",
     "seen_at": "2026-12-18T14:22:14Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3598209100",
+    "title": "Pronájem bytu 1+1 37 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-reckovice-druzstevni/3598209100",
+    "disposition": "1+1",
+    "seen_at": "2026-12-18T16:21:15Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4268249164",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cernovice-famerovo-namesti/4268249164",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-18T16:21:15Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b250af1265a469a15023d01",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-vlhka/6b250af1265a469a15023d01/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-18T16:21:15Z"
   }
 ]
