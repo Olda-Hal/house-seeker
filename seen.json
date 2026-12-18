@@ -7954,5 +7954,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-vlhka/6b250af1265a469a15023d01/",
     "disposition": "1+kk",
     "seen_at": "2026-12-18T16:21:15Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1100574",
+    "title": "Pronájem bytu 1+kk 29 m², Markéty Kuncové, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1100574-nabidka-pronajem-bytu-markety-kuncove-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-18T19:21:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2524c5a6d44e17ed01be3b",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dornych/6b2524c5a6d44e17ed01be3b/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-18T19:21:23Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3494400076",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-lesna-halasovo-namesti/3494400076",
+    "disposition": "1+1",
+    "seen_at": "2026-12-18T19:21:23Z"
   }
 ]
