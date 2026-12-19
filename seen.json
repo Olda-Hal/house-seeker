@@ -7986,5 +7986,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabovresky-zahrebska/2492158028",
     "disposition": "1+1",
     "seen_at": "2026-12-18T22:21:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b255945798ffeecb30590c9",
+    "title": "Pronájem bytu 1+1 37 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-druzstevni/6b255945798ffeecb30590c9/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-19T08:21:40Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b255125e2ce1499c603dc34",
+    "title": "Pronájem bytu 1+kk 38 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-famerovo-namesti/6b255125e2ce1499c603dc34/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-19T08:21:40Z"
   }
 ]
