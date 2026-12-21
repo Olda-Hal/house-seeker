@@ -8058,5 +8058,29 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-leskavy/6b27dd41455b79a3f70bc519/",
     "disposition": "1+kk",
     "seen_at": "2026-12-20T18:23:54Z"
+  },
+  {
+    "source": "sreality",
+    "id": "3209646156",
+    "title": "Pronájem bytu 1+1 36 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-zabovresky-zahrebska/3209646156",
+    "disposition": "1+1",
+    "seen_at": "2026-12-21T11:21:30Z"
+  },
+  {
+    "source": "sreality",
+    "id": "74403916",
+    "title": "Pronájem bytu 1+kk 30 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-stare-brno-kopecna/74403916",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-21T11:21:30Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1872253004",
+    "title": "Pronájem bytu 1+kk 42 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-fuchsova/1872253004",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-21T11:21:30Z"
   }
 ]
