@@ -8162,5 +8162,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-mesto-namesti-svobody/2378125388",
     "disposition": "1+kk",
     "seen_at": "2026-12-22T12:26:21Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2858307660",
+    "title": "Pronájem bytu 1+kk 40 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-milady-horakove/2858307660",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-22T19:21:46Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1101183",
+    "title": "Pronájem bytu 1+1 35 m², Kotlářská, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101183-nabidka-pronajem-bytu-kotlarska-brno",
+    "disposition": "1+1",
+    "seen_at": "2026-12-22T19:21:46Z"
   }
 ]
