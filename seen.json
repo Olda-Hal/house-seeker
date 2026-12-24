@@ -8282,5 +8282,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-mesto-koblizna/2479771724",
     "disposition": "1+kk",
     "seen_at": "2026-12-23T20:21:56Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2be3d7b2947575cc02ab07",
+    "title": "Pronájem bytu 1+kk 24 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-koblizna/6b2be3d7b2947575cc02ab07/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-24T06:30:11Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b2bd2d7d2318a48cd03afc0",
+    "title": "Pronájem bytu 1+1 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-bellova/6b2bd2d7d2318a48cd03afc0/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-24T06:30:11Z"
   }
 ]
