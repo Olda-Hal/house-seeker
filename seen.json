@@ -8466,5 +8466,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-zabrdovice-cejl/2327662668",
     "disposition": "1+kk",
     "seen_at": "2026-12-28T18:24:03Z"
+  },
+  {
+    "source": "sreality",
+    "id": "1837977676",
+    "title": "Pronájem bytu 1+1 35 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+1/brno-lesna-fillova/1837977676",
+    "disposition": "1+1",
+    "seen_at": "2026-12-28T20:22:23Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b32bbc5642aa96720071970",
+    "title": "Pronájem bytu 1+kk 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-komarovska/6b32bbc5642aa96720071970/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-28T20:22:23Z"
   }
 ]
