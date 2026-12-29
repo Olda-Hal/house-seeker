@@ -8578,5 +8578,45 @@
     "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1102886-nabidka-pronajem-bytu-koliste-brno",
     "disposition": "1+kk",
     "seen_at": "2026-12-29T14:22:06Z"
+  },
+  {
+    "source": "sreality",
+    "id": "4030484556",
+    "title": "Pronájem bytu 1+kk 22 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-brno-bayerova/4030484556",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-29T15:22:12Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1102898",
+    "title": "Pronájem bytu 1+kk 30 m², Komárovská, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1102898-nabidka-pronajem-bytu-komarovska-brno",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-29T15:22:12Z"
+  },
+  {
+    "source": "bezrealitky",
+    "id": "1102894",
+    "title": "Pronájem bytu 1+1 36 m², ulice Čoupkových, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1102894-nabidka-pronajem-bytu-ulice-coupkovych-brno",
+    "disposition": "1+1",
+    "seen_at": "2026-12-29T15:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b32bb9cb71b0ea4c007690c",
+    "title": "Pronájem bytu 1+1 35 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-fillova/6b32bb9cb71b0ea4c007690c/",
+    "disposition": "1+1",
+    "seen_at": "2026-12-29T15:22:12Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b328e859af423ce32057c44",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-nove-sady/6b328e859af423ce32057c44/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-29T15:22:12Z"
   }
 ]
