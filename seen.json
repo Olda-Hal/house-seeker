@@ -8554,5 +8554,21 @@
     "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-cerna-pole-drobneho/22827084",
     "disposition": "1+kk",
     "seen_at": "2026-12-29T12:26:21Z"
+  },
+  {
+    "source": "sreality",
+    "id": "2771144780",
+    "title": "Pronájem bytu 1+kk 34 m²",
+    "url": "https://www.sreality.cz/detail/pronajem/byt/1+kk/brno-ponava-reissigova/2771144780",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-29T13:22:02Z"
+  },
+  {
+    "source": "idnes",
+    "id": "6b328e4aaba2f5ec08022064",
+    "title": "Pronájem bytu 1+kk 33 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-nove-sady/6b328e4aaba2f5ec08022064/",
+    "disposition": "1+kk",
+    "seen_at": "2026-12-29T13:22:02Z"
   }
 ]
